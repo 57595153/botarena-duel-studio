@@ -1,0 +1,8 @@
+# local build / validation outputs
+out/
+dist/
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
